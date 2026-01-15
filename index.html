@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الحمامده FC - Tactical Center</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Welcome Modal -->
+    <div id="welcomeModal" class="modal active">
+        <div class="modal-content glass-panel">
+            <h1>🔷 الحمامده FC 🔷</h1>
+            <p class="prayer-text">يرجي الدعاء بالشفاء العاجل للكابتن عمر الغيطاني</p>
+
+            <div class="signings-section">
+                <h2>🔥 أحدث الصفقات 🔥</h2>
+                <div class="signings-container">
+                    <div class="signing-card">
+                        <div class="signing-image">
+                            <img src="images/signing_ammar.png" alt="عمار علاء">
+                        </div>
+                        <div class="signing-info">
+                            <h3>عمار علاء</h3>
+                            <p class="price-tag">33M €</p>
+                        </div>
+                    </div>
+                    <div class="signing-card">
+                        <div class="signing-image">
+                            <img src="images/signing_ghitani.png" alt="الغيطاني">
+                        </div>
+                        <div class="signing-info">
+                            <h3>الغيطاني</h3>
+                            <p class="price-tag">47M €</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button id="enterBtn" class="action-btn">الدخول للنادي</button>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <main class="app-container hidden">
+
+        <!-- Header -->
+        <header class="main-header">
+            <h1>الحمامده FC</h1>
+            <p class="subtitle">فخر الديربي</p>
+        </header>
+
+        <!-- Trophy Cabinet -->
+        <section class="trophy-cabinet">
+            <h2>🏆 دولاب البطولات (18 دوري ديربي حموده)</h2>
+            <div class="trophy-grid" id="trophyGrid">
+                <!-- Trophies injected by JS -->
+            </div>
+        </section>
+
+        <!-- Tactical Pitch -->
+        <section class="tactical-board">
+            <h2>📋 التشكيلة (4-1-2)</h2>
+            <div class="pitch-container">
+                <div class="pitch" id="pitch">
+                    <!-- Lines -->
+                    <div class="pitch-line half-way-line"></div>
+                    <div class="pitch-line center-circle"></div>
+                    <div class="pitch-line penalty-area top"></div>
+                    <div class="pitch-line penalty-area bottom"></div>
+
+                    <!-- Players will be injected here -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Instruction Modal -->
+    <div id="instructionModal" class="modal">
+        <div class="modal-content glass-panel">
+            <h3 id="modalPlayerName">تعليمات اللاعب</h3>
+            <div id="instructionOptions" class="instruction-options-container">
+                <!-- Chips injected by JS -->
+            </div>
+            <div class="modal-actions">
+                <button id="saveInstructionBtn" class="action-btn">حفظ</button>
+                <button id="closeInstructionBtn" class="secondary-btn">إغلاق</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
